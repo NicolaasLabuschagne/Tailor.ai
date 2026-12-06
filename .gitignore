@@ -40,6 +40,12 @@ pnpm-debug.log*
 # Vercel
 .vercel
 
+# Prisma generated client
+/generated/prisma
+
+# User uploads
+/public/uploads
+
 # Editors / IDEs
 .vs/
 .vscode/*
